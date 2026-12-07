@@ -388,6 +388,13 @@ em.hl{color:var(--muted)}
 .uten img{aspect-ratio:auto;height:auto}
 .hero-pic img{display:block;object-position:47% 50%}
 @media (max-width:640px){.story{flex-basis:58%}.story figcaption{font-size:13px}}
+
+/* faixa de confiança no celular: um item por linha, sem bolinhas soltas */
+@media (max-width:640px){
+  .trust{display:grid;grid-template-columns:1fr;gap:4px;justify-content:start;margin-top:18px}
+  .trust .br{display:none}
+  .trust li::before,.trust li + li::before,.trust .br + li::before{content:"✓";display:inline;width:auto;height:auto;background:none;border-radius:0;margin:0 8px 0 0;color:var(--muted);top:0;font-weight:700}
+}
 </style>
 </head>
 <body>
@@ -508,6 +515,22 @@ em.hl{color:var(--muted)}
   </div>
 </section>
 
+<!-- ================= BÔNUS ================= -->
+<section class="sec white bonus">
+  <div class="wrap">
+    <h2 class="h2">Além disso, ainda vou te dar como bônus acesso a ferramentas que vão <em class="hl">facilitar muito a sua vida</em></h2>
+    <div class="bonus-list">
+      <div class="bonus-row"><span class="caps">Bônus 01</span><h3>Lista de fornecedores</h3><p>Fornecedores <strong>confiáveis e com bom custo-benefício</strong>, com meus comentários pessoais, para você não gastar horas pesquisando quem é sério e quem vai te vender ingrediente adulterado. São lojas online que entregam em todo o Brasil.</p></div>
+      <div class="bonus-row"><span class="caps">Bônus 02</span><h3>Lista de compras otimizada</h3><p>De matérias-primas e utensílios, para você saber exatamente o que comprar, sem desperdício e sem aquela sensação de estar perdida em mil links de lojas.</p></div>
+      <div class="bonus-row"><span class="caps">Bônus 03</span><h3>Calculadora de receitas e de compras</h3><p>Na de receitas, você diz quanto quer produzir e o peso final do seu cosmético, e ela transforma automaticamente as porcentagens da fórmula em gramas de cada ingrediente. Na de compras, você fala o que quer fazer e ela monta a lista de compras completa. Literalmente não tem como errar.</p></div>
+      <div class="bonus-row"><span class="caps">Bônus 04</span><h3>Tabela com 47 ingredientes</h3><p>Tabela de propriedades com 24 óleos essenciais, 15 óleos vegetais e 8 manteigas vegetais, com características, usos comuns e contraindicações.</p></div>
+      <div class="bonus-row"><span class="caps">Bônus 05</span><h3>Checklist</h3><p>Para não esquecer nada antes de colocar a mão na massa.</p></div>
+      <div class="bonus-row"><span class="caps">Bônus 06</span><h3>Álcool 70º para limpeza</h3><p>Como fazer o seu próprio álcool 70º, usando álcool de cereais.</p></div>
+      <div class="bonus-row"><span class="caps">Bônus 07</span><h3>Conversor de óleos essenciais</h3><p>De gramas (peso) para gotas.</p></div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= DEPOIMENTOS ================= -->
 <section class="sec sage">
   <div class="wrap">
@@ -559,22 +582,6 @@ em.hl{color:var(--muted)}
     <figure class="story"><img src="img/story-03.jpg" alt="Bella ao lado de dezenas de shampoos sólidos recém-prensados" width="540" height="960" loading="lazy"><figcaption>Prensando 40 shampoos</figcaption></figure>
     <figure class="story"><video class="lazyvid" data-src="img/story-04.mp4" poster="img/story-04.jpg" muted loop playsinline preload="none" aria-label="Manteiga corporal sendo batida, com o feedback de uma cliente"></video><figcaption>Feedback da manteiga</figcaption></figure>
     <figure class="story"><img src="img/story-05.jpg" alt="Bella sorrindo no meio de uma parede de caixas de pedidos" width="540" height="960" loading="lazy"><figcaption>Pedidos prontos para envio</figcaption></figure>
-  </div>
-</section>
-
-<!-- ================= BÔNUS ================= -->
-<section class="sec white bonus">
-  <div class="wrap">
-    <h2 class="h2">Além disso, ainda vou te dar como bônus acesso a ferramentas que vão <em class="hl">facilitar muito a sua vida</em></h2>
-    <div class="bonus-list">
-      <div class="bonus-row"><span class="caps">Bônus 01</span><h3>Lista de fornecedores</h3><p>Fornecedores <strong>confiáveis e com bom custo-benefício</strong>, com meus comentários pessoais, para você não gastar horas pesquisando quem é sério e quem vai te vender ingrediente adulterado. São lojas online que entregam em todo o Brasil.</p></div>
-      <div class="bonus-row"><span class="caps">Bônus 02</span><h3>Lista de compras otimizada</h3><p>De matérias-primas e utensílios, para você saber exatamente o que comprar, sem desperdício e sem aquela sensação de estar perdida em mil links de lojas.</p></div>
-      <div class="bonus-row"><span class="caps">Bônus 03</span><h3>Calculadora de receitas e de compras</h3><p>Na de receitas, você diz quanto quer produzir e o peso final do seu cosmético, e ela transforma automaticamente as porcentagens da fórmula em gramas de cada ingrediente. Na de compras, você fala o que quer fazer e ela monta a lista de compras completa. Literalmente não tem como errar.</p></div>
-      <div class="bonus-row"><span class="caps">Bônus 04</span><h3>Tabela com 47 ingredientes</h3><p>Tabela de propriedades com 24 óleos essenciais, 15 óleos vegetais e 8 manteigas vegetais, com características, usos comuns e contraindicações.</p></div>
-      <div class="bonus-row"><span class="caps">Bônus 05</span><h3>Checklist</h3><p>Para não esquecer nada antes de colocar a mão na massa.</p></div>
-      <div class="bonus-row"><span class="caps">Bônus 06</span><h3>Álcool 70º para limpeza</h3><p>Como fazer o seu próprio álcool 70º, usando álcool de cereais.</p></div>
-      <div class="bonus-row"><span class="caps">Bônus 07</span><h3>Conversor de óleos essenciais</h3><p>De gramas (peso) para gotas.</p></div>
-    </div>
   </div>
 </section>
 
