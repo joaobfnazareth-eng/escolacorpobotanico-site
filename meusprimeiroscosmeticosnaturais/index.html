@@ -114,7 +114,8 @@ em.hl{font-style:normal;color:var(--hib)}
 .big-n small{font-size:38px;vertical-align:top;line-height:1.5;margin-right:6px}
 .big-cap{font-size:20px;line-height:1.45;margin-top:14px;max-width:360px}
 .uten{margin-top:34px}.uten img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.economia{margin-top:30px;padding:22px 26px;background:var(--bg);border-left:3px solid var(--hib)}
+.economia{max-width:none;margin-top:34px;padding:30px 32px;background:var(--ink);color:var(--bg);font-size:24px;line-height:1.45}
+.economia strong{color:var(--bg)}
 
 /* como funciona */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
@@ -190,6 +191,7 @@ footer p{font-size:14px;opacity:.6;margin-top:10px}
   .prof img,.prof .ph{width:180px;height:180px}
 }
 @media (max-width:640px){
+.economia{padding:24px 22px;font-size:21px}
   body{font-size:18px}
   .wrap{padding:0 20px}
   .topbar .caps{display:none}
@@ -244,7 +246,7 @@ em.hl{color:var(--muted)}
 .u{text-decoration-color:var(--muted)}
 .trust li::before,.quem li::before,.inc li::before,.bon li::before{color:var(--muted)}
 .step .caps,.faq summary::after{color:var(--muted)}
-.grupo,.economia{border-left-color:var(--muted)}
+.grupo{border-left-color:var(--muted)}
 .hero{background:var(--bg)}
 .offer{border:1px solid var(--ink)}
 .plan{background:var(--bg)}
@@ -505,7 +507,7 @@ em.hl{color:var(--muted)}
       <p>E quase tudo você já tem na cozinha: panela, tigelas, colher e uma batedeira de bolo comum. A única coisa que talvez você precise comprar é uma <strong>balança de precisão</strong>, que custa em torno de R$30.</p>
       <p>A lista de compras do curso foi pensada para os mesmos ingredientes servirem em várias receitas, então <strong>nada fica parado no armário</strong>. E dá para começar com menos, fazendo 1 ou 2 cosméticos primeiro.</p>
       <p>Os óleos essenciais são o item mais caro da lista. Mas dá para começar sem eles, ou escolher um só e usar em todos os cosméticos.</p>
-      <p class="economia">Nas minhas contas, fazendo em casa você economiza em torno de <strong>R$850 por ano</strong>.</p>
+      <p class="economia">Fazendo em casa você <strong>economiza R$&nbsp;850 por&nbsp;ano</strong> (aproximadamente).</p>
     </div>
   </div>
 </section>
