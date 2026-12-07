@@ -400,6 +400,10 @@ em.hl{color:var(--muted)}
   .trust.trust2 .ini + li::before{content:none}
   .trust.trust2 li + li::before{margin:0 6px}
 }
+
+/* barra fixa: só o botão até a pessoa passar por "Quanto custa começar"; depois entra o preço */
+.sticky:not(.preco) .p{display:none}
+.sticky:not(.preco) .btn{flex:1}
 </style>
 </head>
 <body>
@@ -679,6 +683,14 @@ em.hl{color:var(--muted)}
   const heroObs = new IntersectionObserver(e => { heroOut = !e[0].isIntersecting; upd(); });
   heroObs.observe(document.getElementById('topo'));
   const ofObs = new IntersectionObserver(e => { ofertaIn = e[0].isIntersecting; upd(); });
+  // Preço na barra só depois de "Quanto custa começar"
+  const custo = document.querySelector('.custo');
+  const checaPreco = () => {
+    if (!custo || custo.getBoundingClientRect().bottom < 0) {
+      bar.classList.add('preco'); removeEventListener('scroll', checaPreco);
+    }
+  };
+  addEventListener('scroll', checaPreco, {passive: true}); checaPreco();
   ofObs.observe(document.getElementById('oferta'));
 }
 </script>
