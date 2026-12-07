@@ -74,8 +74,9 @@ a{color:inherit}
 .logo .l2{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.5em;margin:4px 0 0 2px;color:var(--ink)}
 
 /* ---------- topo ---------- */
-.topbar{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px}
-.topbar .caps{font-size:12px}
+.topbar{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;padding-top:40px;padding-bottom:8px}
+.topbar .caps{font-size:11px;color:var(--muted)}
+.logo img{display:block;height:96px;width:auto}
 
 /* ---------- hero ---------- */
 .hero{padding:34px 0 100px;background:var(--bg)}
@@ -213,8 +214,9 @@ footer p{font-size:14px;opacity:.6;margin-top:10px}
 @media (max-width: 640px){
   body{font-size:18px}
   .wrap{padding:0 20px}
-  .topbar{padding-top:18px;padding-bottom:18px}
-  .topbar .caps{display:none}
+  .topbar{padding-top:26px;padding-bottom:4px;gap:10px}
+  .topbar .caps{font-size:10px;letter-spacing:.28em}
+  .logo img{height:72px}
   .logo .l1{font-size:26px}.logo .l2{font-size:11px}
   .hero{padding:10px 0 70px}
   .hero h1{font-size:36px}
@@ -252,9 +254,7 @@ footer p{font-size:14px;opacity:.6;margin-top:10px}
 <!-- ================= HERO ================= -->
 <header class="hero">
 <div class="wrap topbar">
-<a aria-label="Carnaval Natural" class="logo" href="#">
-<span class="l1">Carnaval</span><span class="l2">NATURAL</span>
-</a>
+<a class="logo" href="#"><img alt="Carnaval Natural" height="258" src="img/logo-carnaval-natural.png" width="827"/></a>
 <span class="caps">Escola Corpo Botânico</span>
 </div>
 <div class="wrap hero-grid" style="margin-top:30px">
