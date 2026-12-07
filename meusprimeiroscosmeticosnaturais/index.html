@@ -406,6 +406,11 @@ em.hl{color:var(--muted)}
 /* barra fixa: só o botão até a pessoa passar por "Quanto custa começar"; depois entra o preço */
 .sticky:not(.preco) .p{display:none}
 .sticky:not(.preco) .btn{flex:1}
+/* barra flutuante também no computador */
+@media (min-width:641px){
+  .sticky{display:flex;justify-content:center;gap:40px;padding:14px 32px}
+  .sticky .btn,.sticky:not(.preco) .btn,.sticky.preco .btn{flex:0 0 auto;width:auto;padding:16px 44px;font-size:14px;letter-spacing:.1em;white-space:nowrap;line-height:1}
+}
 </style>
 </head>
 <body>
@@ -684,7 +689,8 @@ em.hl{color:var(--muted)}
   const upd = () => bar.classList.toggle('show', heroOut && !ofertaIn);
   const heroObs = new IntersectionObserver(e => { heroOut = !e[0].isIntersecting; upd(); });
   heroObs.observe(document.getElementById('topo'));
-  const ofObs = new IntersectionObserver(e => { ofertaIn = e[0].isIntersecting; upd(); });
+  const ofertaEl = document.getElementById('oferta');
+  const checaOferta = () => { ofertaIn = ofertaEl.getBoundingClientRect().top < innerHeight; upd(); };
   // Preço na barra só depois de "Quanto custa começar"
   const custo = document.querySelector('.custo');
   const checaPreco = () => {
@@ -693,7 +699,7 @@ em.hl{color:var(--muted)}
     }
   };
   addEventListener('scroll', checaPreco, {passive: true}); checaPreco();
-  ofObs.observe(document.getElementById('oferta'));
+  addEventListener('scroll', checaOferta, {passive: true}); checaOferta();
 }
 </script>
 

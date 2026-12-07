@@ -255,6 +255,11 @@ footer p{font-size:14px;opacity:.6;margin-top:10px}
   .prints-hint{display:block;margin-top:14px;font-size:14px;font-weight:600;color:var(--muted)}
   .sticky{display:flex}
 }
+/* barra flutuante também no computador */
+@media (min-width:641px){
+  .sticky{display:flex;justify-content:center;gap:40px;padding:14px 32px}
+  .sticky .btn,.sticky:not(.preco) .btn,.sticky.preco .btn{flex:0 0 auto;width:auto;padding:16px 44px;font-size:14px;letter-spacing:.1em;white-space:nowrap;line-height:1}
+}
 </style>
 </head>
 <body>
@@ -490,7 +495,8 @@ footer p{font-size:14px;opacity:.6;margin-top:10px}
     var heroOut = false, ofertaIn = false;
     var upd = function(){ bar.classList.toggle('show', heroOut && !ofertaIn); };
     new IntersectionObserver(function(e){ heroOut = !e[0].isIntersecting; upd(); }).observe(hero);
-    new IntersectionObserver(function(e){ ofertaIn = e[0].isIntersecting; upd(); }).observe(oferta);
+    var checaOferta = function(){ ofertaIn = oferta.getBoundingClientRect().top < innerHeight; upd(); };
+    addEventListener('scroll', checaOferta, {passive: true}); checaOferta();
     // Preço na barra só depois que a pessoa passa pelos 4 cosméticos
     var cosm = document.querySelector('#aprender .grid4');
     var checaPreco = function(){
