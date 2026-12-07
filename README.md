@@ -7,4 +7,4 @@ Publicado pelo GitHub Pages em https://www.escolacorpobotanico.com.br
 - `home-original/` e `404.html`: levam para a home, mantendo os parâmetros da URL.
 - `CNAME`: domínio do site. Não apagar.
 
-O Carnaval Natural entra em `carnavalnatural/`.
+- `carnavalnatural/`: página de vendas do Carnaval Natural. A fonte fica no repositório `lp-carnaval-natural`; esta pasta é a cópia publicada (Pixel e link da Hotmart no início do `index.html`).
