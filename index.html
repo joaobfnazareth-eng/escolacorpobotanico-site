@@ -2,12 +2,151 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Escola Corpo Botânico</title>
-<meta name="robots" content="noindex">
-<!-- Home provisória: leva para a página do MPCN mantendo os parâmetros (utm, src, sck) -->
-<script>location.replace('/meusprimeiroscosmeticosnaturais/' + location.search + location.hash);</script>
-<meta http-equiv="refresh" content="0; url=/meusprimeiroscosmeticosnaturais/">
-<link rel="canonical" href="https://www.escolacorpobotanico.com.br/meusprimeiroscosmeticosnaturais/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escola Corpo Botânico · Cosméticos naturais</title>
+<meta name="description" content="Cursos e e-books da Escola Corpo Botânico para fazer seus próprios cosméticos naturais.">
+<meta property="og:title" content="Escola Corpo Botânico">
+<meta property="og:image" content="https://www.escolacorpobotanico.com.br/img/home-mpcn.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script>
+  // Pixel da Meta (o mesmo das páginas de venda)
+  window.META_PIXEL_ID = "1080827410795251";
+  if (/escolacorpobotanico/.test(location.hostname)) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', window.META_PIXEL_ID);
+    fbq('track', 'PageView');
+  }
+</script>
+<style>
+:root{--plum:#6E2F5E;--plum-h:#57244A;--hib:#B42F5E;--ink:#27352F;--muted:#5F7F67;--alt:#DCE4D8;--bg:#F7F5F2;--line:#CFD4CB;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Raleway,system-ui,sans-serif;font-weight:500;font-size:18px;line-height:1.55;font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+header.wrap{text-align:center;padding-top:40px;padding-bottom:8px}
+.marca{display:inline-block;text-decoration:none}
+.marca .nome{display:block;font-size:26px;font-weight:800;letter-spacing:.01em;color:var(--plum);line-height:1.1}
+.marca .tag{display:block;margin-bottom:6px;font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:30px;line-height:1.15;font-weight:700;margin:40px 0 0}
+
+.grupo{padding:34px 0 10px}
+.rotulo{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:12px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.lista{display:grid;gap:22px}
+
+.card{background:var(--white);display:flex;flex-direction:column}
+.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.card .txt{padding:22px 22px 26px;display:flex;flex-direction:column;flex:1}
+.tipo{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--hib)}
+.card h2{font-size:24px;line-height:1.2;font-weight:800;color:var(--plum);margin:8px 0 10px}
+.card p{font-size:17px}
+.btn{display:block;margin-top:22px;background:var(--plum);color:#fff;text-decoration:none;text-align:center;font-weight:700;letter-spacing:.1em;font-size:14px;text-transform:uppercase;padding:17px 20px;border-radius:999px;transition:background .15s}
+.btn:hover{background:var(--plum-h)}
+.btn.sec{background:none;color:var(--plum);box-shadow:inset 0 0 0 2px var(--plum)}
+.btn.sec:hover{background:var(--plum);color:#fff}
+
+/* Em breve: foto apagada + selo */
+.breve .foto{position:relative}
+.breve img{filter:saturate(.55) opacity(.85)}
+.selo{position:absolute;left:16px;top:16px;background:var(--ink);color:var(--bg);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px 6px}
+
+/* E-books: sem foto, faixa lateral */
+.ebook{border-left:3px solid var(--plum)}
+.ebook .txt{padding:22px 22px 24px 22px}
+.ebook h2{font-size:21px}
+
+footer.wrap{margin-top:50px;padding-top:34px;padding-bottom:44px;border-top:1px solid var(--line);text-align:center;font-size:15px;color:var(--muted)}
+footer a{color:var(--plum);font-weight:700;text-decoration:none}
+footer small{display:block;margin-top:10px;font-size:13px}
+
+@media (min-width:760px){
+  header.wrap{padding-top:56px}
+  .marca .nome{font-size:32px}
+  h1{font-size:44px}
+  .grupo{padding-top:48px}
+  .cursos .lista,.ebooks .lista{grid-template-columns:1fr 1fr;gap:26px}
+  .card h2{font-size:28px}
+  .ebook h2{font-size:22px}
+}
+</style>
 </head>
-<body><a href="/meusprimeiroscosmeticosnaturais/">Meus Primeiros Cosméticos Naturais</a></body>
+<body>
+
+<header class="wrap">
+  <a class="marca" href="/"><span class="tag">Escola</span><span class="nome">Corpo Botânico</span></a>
+  <h1>Nossos cursos e produtos</h1>
+</header>
+
+<main class="wrap">
+
+  <section class="grupo cursos">
+    <h2 class="rotulo">Cursos online</h2>
+    <div class="lista">
+      <article class="card">
+        <a href="/meusprimeiroscosmeticosnaturais/" tabindex="-1"><img src="img/home-mpcn.jpg" alt="Bella sorrindo atrás da bancada com ingredientes e utensílios" width="900" height="675"></a>
+        <div class="txt">
+          <span class="tipo">Curso online</span>
+          <h2>Meus Primeiros Cosméticos Naturais</h2>
+          <p>Aprenda a fazer seus 5 primeiros cosméticos naturais e sólidos: shampoo, condicionador, desodorante, manteiga e bálsamo.</p>
+          <a class="btn js-link" href="/meusprimeiroscosmeticosnaturais/">Saiba mais</a>
+        </div>
+      </article>
+
+      <article class="card breve">
+        <div class="foto"><img src="img/home-carnaval.jpg" alt="Bella mostrando dois potes de maquiagem natural, um branco e um azul" width="900" height="675" loading="lazy"><span class="selo">Em breve</span></div>
+        <div class="txt">
+          <span class="tipo">Curso online</span>
+          <h2>Carnaval Natural</h2>
+          <p>Crie sua própria maquiagem natural para o Carnaval.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="grupo ebooks">
+    <h2 class="rotulo">E-books</h2>
+    <div class="lista">
+      <article class="card ebook">
+        <div class="txt">
+          <span class="tipo">E-book gratuito</span>
+          <h2>Cosméticos artesanais: o que muda com a nova regulamentação</h2>
+          <p>Um guia prático para entender as regras da Anvisa e adequar sua produção.</p>
+          <a class="btn sec js-link" href="https://eusoulalquimias.hotmart.host/guiacosmeticosartesanais">Saiba mais</a>
+        </div>
+      </article>
+      <article class="card ebook">
+        <div class="txt">
+          <span class="tipo">E-book</span>
+          <h2>Vela de massagem 100% natural</h2>
+          <p>Um guia prático completo para iniciantes.</p>
+          <a class="btn sec js-link" href="https://hotmart.com/pt-br/marketplace/produtos/vela-de-massagem-100-natural-um-guia-pratico-completo-para-iniciantes/E108146866K">Saiba mais</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  Instagram: <a href="https://www.instagram.com/eusoulalquimias">@eusoulalquimias</a>
+  <small>Escola Corpo Botânico</small>
+</footer>
+
+<script>
+  // Repassa os parâmetros de anúncio (utm, src, sck) para as páginas dos cursos
+  {
+    const q = location.search;
+    if (q) document.querySelectorAll('.js-link').forEach(a => {
+      a.href += (a.href.includes('?') ? '&' : '?') + q.slice(1);
+    });
+  }
+</script>
+</body>
 </html>
