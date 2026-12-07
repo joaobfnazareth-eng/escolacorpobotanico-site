@@ -389,11 +389,16 @@ em.hl{color:var(--muted)}
 .hero-pic img{display:block;object-position:47% 50%}
 @media (max-width:640px){.story{flex-basis:58%}.story figcaption{font-size:13px}}
 
-/* faixa de confiança no celular: um item por linha, sem bolinhas soltas */
+/* faixa de confiança: depois da foto, numa linha só, com bolinhas */
+.trust.trust2{display:flex;flex-wrap:nowrap;justify-content:center;gap:0;margin:-24px 0 0;white-space:nowrap}
+.trust.trust2 li{flex-shrink:0}
+.trust.trust2 li::before{content:none}
+.trust.trust2 li + li::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:var(--muted);margin:0 12px;vertical-align:middle;position:relative;top:-1px}
 @media (max-width:640px){
-  .trust{display:grid;grid-template-columns:1fr;gap:4px;justify-content:start;margin-top:18px}
-  .trust .br{display:none}
-  .trust li::before,.trust li + li::before,.trust .br + li::before{content:"✓";display:inline;width:auto;height:auto;background:none;border-radius:0;margin:0 8px 0 0;color:var(--muted);top:0;font-weight:700}
+  .trust.trust2{font-size:min(12px,2.9vw);letter-spacing:0;margin-top:-30px;justify-content:center}
+  .trust.trust2 .ini{display:none}
+  .trust.trust2 .ini + li::before{content:none}
+  .trust.trust2 li + li::before{margin:0 6px}
 }
 </style>
 </head>
@@ -411,9 +416,9 @@ em.hl{color:var(--muted)}
       <p class="sub">Um curso direto ao ponto, para quem está começando do zero. Você aprende o essencial sobre os ingredientes e <strong>faz junto comigo 5 cosméticos naturais e veganos:</strong></p>
       <ul class="chips prods"><li>Shampoo sólido</li><li>Condicionador sólido</li><li>Desodorante</li><li>Manteiga corporal</li><li>Bálsamo labial</li></ul>
       <a class="btn" href="#oferta">QUERO COMEÇAR</a>
-      <ul class="trust"><li>Para iniciantes</li><li>Aulas gravadas</li><li aria-hidden="true" class="br"></li><li>Grupo de dúvidas com a Bella</li><li>7 dias de garantia</li></ul>
     </div>
     <figure class="hero-pic"><img src="img/hero-bella.jpg" alt="Bella sorrindo atrás da bancada, com ingredientes e utensílios, e prateleiras de vidros ao fundo" width="1280" height="722" fetchpriority="high"></figure>
+    <ul class="trust trust2"><li class="ini">Para iniciantes</li><li>Aulas gravadas</li><li>Grupo de dúvidas com a Bella</li><li>7 dias de garantia</li></ul>
   </div>
 </header>
 
