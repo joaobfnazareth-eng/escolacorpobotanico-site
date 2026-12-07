@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Meus Primeiros Cosméticos Naturais</title>
+<meta content="Curso direto ao ponto, para iniciantes: faça em casa shampoo sólido, condicionador sólido, desodorante, manteiga corporal e bálsamo labial naturais e veganos." name="description"/>
+<meta content="Faça em casa cosméticos naturais que você usa todo dia, mesmo começando do zero" property="og:title"/>
+<meta content="website" property="og:type"/>
+<meta content="#F7F5F2" name="theme-color"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- ============ CONFIGURAÇÃO ============ -->
+<script>
+  // Links de checkout da Hotmart (os mesmos da página atual)
+  window.HOTMART_1ANO = "https://pay.hotmart.com/T101547153M?off=ajuk6fev";
+  window.HOTMART_VITALICIO = "https://pay.hotmart.com/T101547153M?off=47wgiyoo";
+  // Pixel da Meta (o mesmo da página atual)
+  window.META_PIXEL_ID = "1080827410795251";
+  // WhatsApp de dúvidas
+  window.WHATSAPP_URL = "https://wa.me/5521996186534/?text=Ola!%20Estava%20no%20site%20e%20estou%20com%20uma%20d%C3%BAvida%20sobre%20o%20curso%20Meus%20Primeiros%20Cosm%C3%A9ticos%20Naturais";
+</script>
+<script>
+  if (window.META_PIXEL_ID && !/SEU_/.test(window.META_PIXEL_ID) && /escolacorpobotanico/.test(location.hostname)) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', window.META_PIXEL_ID);
+    fbq('track', 'PageView');
+    fbq('track', 'ViewContent', {content_name: 'Meus Primeiros Cosméticos Naturais', value: 197, currency: 'BRL'});
+  }
+</script>
+<style>
+/*
+  VOICE: a Bella falando com quem nunca fez um cosmético; calma, direta, sem exagero.
+  IDEA: a mesma linguagem visual do Carnaval Natural (direção A, paleta ECB 1/12/2026).
+  PICTURE: fotos reais dos cosméticos e prints reais de alunas (telefones apagados).
+  COLOUR and TYPE: off-white, verde clarinho alternado, ameixa nos títulos e botões, hibisco só em detalhes; Raleway 700/500.
+  LAYOUT: topo com foto, 5 cards, para quem, custo, como funciona, prints, Bella, oferta escura, FAQ. Sem efeitos de rolagem.
+*/
+:root{
+  color-scheme:light;
+  --bg:#F7F5F2; --alt:#DCE4D8; --ink:#27352F; --muted:#5F7F67; --line:#CFD4CB;
+  --plum:#6E2F5E; --plum-deep:#57244A; --hib:#B42F5E; --white:#FFFFFF;
+  --sans:'Raleway','Helvetica Neue',Arial,sans-serif; --wrap:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:500;font-size:20px;line-height:1.65;font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+strong{font-weight:700;color:inherit}
+.caps{font-weight:600;text-transform:uppercase;letter-spacing:.32em;font-size:13px}
+.u{text-decoration:underline;text-decoration-color:var(--hib);text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-skip-ink:none}
+em.hl{font-style:normal;color:var(--hib)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--plum);color:#fff;text-decoration:none;font-weight:700;letter-spacing:.1em;font-size:15px;padding:22px 34px;border-radius:999px;transition:background .15s;text-align:center}
+.btn:hover{background:var(--plum-deep)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:22px;font-weight:600;font-size:15px;letter-spacing:.05em;list-style:none;color:var(--muted)}
+.trust li::before{content:"✓";margin-right:8px;color:var(--hib)}
+
+/* foto que ainda falta: some quando a foto real entra */
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--alt);color:var(--muted);font-weight:600;font-size:15px;letter-spacing:.04em;padding:20px;outline:2px dashed var(--muted);outline-offset:-10px}
+
+/* topo */
+.topbar{display:flex;justify-content:space-between;align-items:center;padding-top:26px;padding-bottom:26px}
+.logo{display:inline-flex;flex-direction:column;line-height:1;text-decoration:none}
+.logo .l1{font-weight:700;font-size:26px;color:var(--plum)}
+.logo .l2{font-weight:600;font-size:12px;letter-spacing:.42em;margin:6px 0 0 1px}
+.topbar .caps{font-size:12px}
+.hero{padding:34px 0 100px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center;margin-top:20px}
+.pre{font-weight:600;color:var(--muted);font-size:17px;letter-spacing:.04em;margin-bottom:18px}
+.hero h1{font-size:58px;line-height:1.08;font-weight:700;letter-spacing:-.015em;color:var(--plum);margin-bottom:26px;text-wrap:balance}
+.hero .sub{font-size:22px;line-height:1.45;max-width:580px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 34px;list-style:none}
+.chips li{font-weight:600;font-size:14px;letter-spacing:.06em;padding:9px 16px 7px;border:1px solid var(--ink);border-radius:999px}
+.hero-photo img,.hero-photo .ph{width:100%;aspect-ratio:4/5;object-fit:cover}
+
+/* seções */
+.sec{padding:110px 0}
+.pearl{background:var(--bg)} .white{background:var(--white)} .sage{background:var(--alt)} .dark{background:var(--ink);color:var(--bg)}
+.h2{font-size:46px;line-height:1.1;font-weight:700;letter-spacing:-.01em;color:var(--plum);margin-bottom:28px;text-wrap:balance}
+.lead{font-size:23px;line-height:1.45;max-width:760px;margin:-8px 0 50px}
+.prose p{margin-bottom:18px} .prose p:last-child{margin-bottom:0}
+
+/* 5 cosméticos */
+.grid5{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}
+.card{grid-column:span 2;background:var(--white);padding:18px 18px 26px;display:flex;flex-direction:column}
+.card:nth-child(4){grid-column:2 / span 2}
+.card img,.card .ph{width:100%;aspect-ratio:1/1;object-fit:cover}
+.card h3{font-size:24px;line-height:1.15;font-weight:700;color:var(--plum);margin:22px 0 10px}
+.card p{font-size:18px;line-height:1.55}
+.meta{list-style:none;margin-top:auto;padding-top:18px}
+.meta li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-top:1px solid var(--line);font-size:15px;font-weight:600;color:var(--muted)}
+.meta li b{font-weight:700;color:var(--ink);text-align:right;white-space:nowrap}
+
+/* para quem */
+.quem{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.quem h3{font-size:26px;font-weight:700;color:var(--plum);margin-bottom:10px}
+.quem ul{list-style:none}
+.quem li{padding:20px 0 20px 36px;border-top:1px solid #b9c6b4;position:relative;font-size:19px}
+.quem li::before{content:"✓";position:absolute;left:2px;top:19px;font-weight:700;color:var(--hib)}
+.quem .no li::before{content:"✕";color:var(--muted)}
+.closing{margin-top:56px;font-size:26px;line-height:1.4;max-width:860px}
+
+/* custo */
+.custo .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}
+.big-n{font-size:96px;line-height:1;font-weight:700;color:var(--plum);letter-spacing:-.03em;white-space:nowrap}
+.big-n small{font-size:38px;vertical-align:top;line-height:1.5;margin-right:6px}
+.big-cap{font-size:20px;line-height:1.45;margin-top:14px;max-width:360px}
+.uten{margin-top:34px}.uten img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.economia{margin-top:30px;padding:22px 26px;background:var(--bg);border-left:3px solid var(--hib)}
+
+/* como funciona */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.step{padding:34px 34px 10px 0}
+.step + .step{padding-left:34px;border-left:1px solid var(--line)}
+.step .caps{font-size:12px;color:var(--hib)}
+.step h3{font-size:27px;line-height:1.15;font-weight:700;color:var(--plum);margin:14px 0}
+.step p{font-size:inherit}
+.grupo{margin-top:40px;padding:30px 36px;background:var(--white);border-left:3px solid var(--hib);font-size:21px}
+
+/* prints */
+.prints{columns:4 230px;column-gap:20px}
+.print{break-inside:avoid;margin:0 0 20px}
+.print img{width:100%;border:1px solid var(--line)}
+.prints-hint{display:none}
+
+/* Bella */
+.prof .wrap{display:grid;grid-template-columns:260px 1fr;gap:64px;align-items:center;max-width:980px}
+.prof img,.prof .ph{width:260px;height:260px;border-radius:50%;object-fit:cover;outline-offset:-14px}
+
+/* oferta */
+.final{padding:120px 0;text-align:center}
+.final .h2{color:var(--bg);margin-bottom:46px}
+.offer{background:var(--bg);color:var(--ink);max-width:760px;margin:0 auto;padding:46px 44px 40px;text-align:left}
+.oc-name{font-size:30px;line-height:1.15;font-weight:700;color:var(--plum);padding-bottom:6px}
+.offer ul{list-style:none}
+.inc li,.bon li{padding:10px 0 10px 30px;border-bottom:1px solid var(--line);font-size:17px;position:relative}
+.inc li::before,.bon li::before{content:"✓";position:absolute;left:2px;top:10px;font-weight:700;color:var(--hib)}
+.oc-label{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:28px 0 4px}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+.plan{border:1px solid var(--line);background:var(--white);padding:26px 22px 22px;display:flex;flex-direction:column}
+.plan .caps{font-size:12px;color:var(--muted);letter-spacing:.16em}
+.plan strong{display:block;font-size:52px;line-height:1;letter-spacing:-.02em;color:var(--plum);margin:14px 0 6px;white-space:nowrap}
+.plan strong small{font-size:22px;vertical-align:top;line-height:1.6;margin-right:3px}
+.plan .inst{font-weight:700;color:var(--plum);font-size:17px;margin-bottom:20px}
+.plan .btn{margin-top:auto;padding:18px 14px;font-size:13px}
+.garantia{margin-top:28px;font-size:17px;line-height:1.55;color:var(--ink)}
+.garantia b{color:var(--plum)}
+
+/* FAQ */
+.faq{max-width:860px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:24px 44px 24px 0;font-weight:700;font-size:21px;color:var(--plum);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:18px;font-size:30px;font-weight:500;color:var(--hib)}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.faq details p{padding:0 0 26px;font-size:19px}
+.zap{margin-top:40px;font-size:20px}
+.zap a{font-weight:700;color:var(--plum);text-decoration-color:var(--hib);text-underline-offset:5px}
+
+footer{background:var(--ink);color:var(--bg);padding:44px 0 50px;text-align:center}
+footer .caps{font-size:12px}
+footer p{font-size:14px;opacity:.6;margin-top:10px}
+
+/* barra fixa do celular */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--bg);border-top:1px solid var(--line);padding:12px 16px;display:none;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .25s}
+.sticky.show{transform:none}
+.sticky .btn{padding:14px 20px;font-size:13px;width:auto}
+.sticky .p{font-weight:700;font-size:22px;line-height:1;white-space:nowrap;color:var(--plum)}
+.sticky .p small{display:block;font-weight:600;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.sticky .p span{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-top:3px}
+@media (prefers-reduced-motion:reduce){.sticky{transition:none}}
+
+@media (max-width:980px){
+  .hero-grid,.custo .wrap,.prof .wrap,.quem{grid-template-columns:1fr;gap:44px}
+  .grid5{grid-template-columns:1fr 1fr}
+  .card,.card:nth-child(4){grid-column:auto}
+  .steps{grid-template-columns:1fr}
+  .step,.step + .step{padding:30px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .prof .wrap{gap:28px}
+  .prof img,.prof .ph{width:180px;height:180px}
+}
+@media (max-width:640px){
+  body{font-size:18px}
+  .wrap{padding:0 20px}
+  .topbar .caps{display:none}
+  .hero{padding:6px 0 70px}
+  .hero h1{font-size:35px}
+  .hero .sub{font-size:19px}
+  .chips li{font-size:12px;padding:8px 12px 6px}
+  .btn{width:100%;padding:20px 18px;font-size:14px;letter-spacing:.08em}
+  .trust{font-size:13px;gap:6px 18px}
+  .sec{padding:76px 0}
+  .h2{font-size:30px}
+  .lead{font-size:20px;margin-bottom:34px}
+  .grid5{grid-template-columns:1fr}
+  .quem li{font-size:18px}
+  .closing{font-size:21px}
+  .big-n{font-size:76px}
+  .step h3{font-size:24px}
+  .grupo{padding:24px 22px;font-size:19px}
+  .prints{columns:auto;display:flex;align-items:flex-start;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 8px}
+  .print{flex:0 0 82%;height:520px;margin:0;scroll-snap-align:start;display:flex;align-items:center;justify-content:center;background:var(--white);border:1px solid var(--line)}
+  .print img{width:auto;max-width:100%;max-height:100%;border:0}
+  .prints-hint{display:block;margin-top:14px;font-size:14px;font-weight:600;color:var(--muted)}
+  .final{padding:80px 0 120px}
+  .offer{padding:32px 20px 28px}
+  .oc-name{font-size:25px}
+  .plans{grid-template-columns:1fr}
+  .faq summary{font-size:19px}
+  .sticky{display:flex}
+}
+
+/* ===== VERSÃO B: ameixa como cor principal, estrutura nova ===== */
+.hero{text-align:center;padding-bottom:90px}
+.hero-grid{grid-template-columns:1fr;gap:50px;justify-items:center}
+.hero h1{font-size:62px;max-width:980px;margin-left:auto;margin-right:auto}
+.hero .sub{margin:0 auto}
+.hero .chips,.hero .trust{justify-content:center}
+.hero-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;width:100%}
+.hero-row .ph{aspect-ratio:3/4;font-size:13px;padding:10px}
+.grid5{grid-template-columns:1fr;gap:0;border-top:1px solid var(--line)}
+.card,.card:nth-child(4){grid-column:auto;display:grid;grid-template-columns:280px 1fr 300px;gap:0 44px;align-items:center;background:none;padding:28px 0;border-bottom:1px solid var(--line)}
+.card h3{margin:0 0 10px;font-size:30px}
+.card .meta{margin:0;padding:0}
+.final{background:var(--alt);color:var(--ink)}
+.final .h2{color:var(--plum)}
+.offer{background:var(--white)}
+@media (max-width:980px){.card,.card:nth-child(4){grid-template-columns:200px 1fr;gap:20px 30px}.card .meta{grid-column:1 / -1}}
+@media (max-width:640px){.hero-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px 6px;width:auto}.hero-row .ph{flex:0 0 42%;scroll-snap-align:start}.hero{text-align:left}.hero-grid{justify-items:stretch}.hero .chips,.hero .trust{justify-content:flex-start}.hero h1{font-size:35px}.card,.card:nth-child(4){grid-template-columns:1fr}.card h3{font-size:24px}}
+
+/* ===== CORES DA VERSÃO A: verde como cor principal; ameixa só em botões e preço ===== */
+.logo .l1,.hero h1,.h2,.final .h2,.card h3,.quem h3,.step h3,.oc-name,.faq summary{color:var(--ink)}
+em.hl{color:var(--muted)}
+.u{text-decoration-color:var(--muted)}
+.trust li::before,.quem li::before,.inc li::before,.bon li::before{color:var(--muted)}
+.step .caps,.faq summary::after{color:var(--muted)}
+.grupo,.economia{border-left-color:var(--muted)}
+.hero{background:var(--bg)}
+.offer{border:1px solid var(--ink)}
+.plan{background:var(--bg)}
+.hero .prods{gap:0;margin:18px 0 34px}
+.hero .prods li{border:0;border-radius:0;padding:4px 18px;font-size:17px;font-weight:700;letter-spacing:.02em;color:var(--ink)}
+.hero .prods li + li{border-left:1px solid var(--muted)}
+.trust{gap:8px 0}
+.trust li::before{content:none}
+.trust .br{display:none}
+.trust .br + li::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--muted);margin:0 14px;vertical-align:middle;position:relative;top:-1px}
+.trust li + li::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--muted);margin:0 14px 0 14px;vertical-align:middle;position:relative;top:-1px}
+@media (max-width:640px){.hero .prods{flex-direction:column;gap:0;margin:14px 0 28px}.hero .prods li,.hero .prods li + li{border:0;padding:5px 0 5px 28px;font-size:17px;position:relative}.hero .prods li::before{content:"✓";position:absolute;left:2px;top:5px;color:var(--muted);font-weight:700}.trust{gap:2px 0;line-height:1.35;margin-top:16px}.trust li + li::before{margin:0 10px}.trust .br{display:block;flex-basis:100%;height:0}.trust .br::before,.trust .br + li::before{content:none}}
+.hero-pic{width:100%;max-width:1000px}
+.hero-pic img,.hero-pic .ph{width:100%;aspect-ratio:16/9;object-fit:cover}
+@media (max-width:640px){.hero-pic img,.hero-pic .ph{aspect-ratio:4/5}}
+.pre span{background:var(--white);padding:3px 9px 2px;color:var(--ink);font-size:16px;letter-spacing:.02em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.pre{margin-bottom:24px}
+.pre span{font-size:14px;font-weight:500;letter-spacing:.03em;padding:2px 7px 1px}
+.pre strong{font-weight:700}
+/* hierarquia do topo: lista de cosméticos mais leve que o título e o negrito da sub */
+.hero .sub{max-width:640px;text-wrap:pretty}
+.hero .prods{margin:14px 0 36px}
+.hero .prods li{font-weight:500;font-size:17px;letter-spacing:0;color:var(--ink);padding:2px 16px}
+.hero .prods li + li{border-left-color:var(--line)}
+@media (max-width:640px){.hero .prods li,.hero .prods li + li{font-weight:500;padding:4px 0 4px 26px}.hero .prods li::before{top:4px}}
+/* celular: título mais forte e menor, lista vertical com checks ameixa */
+@media (max-width:640px){
+  .hero{padding-bottom:70px}
+  .hero-grid{margin-top:14px;gap:44px}
+  .pre{margin-bottom:22px}
+  .hero h1{font-size:30px;font-weight:800;line-height:1.12;letter-spacing:-.02em;margin-bottom:22px}
+  .hero .sub{font-size:17px;line-height:1.5}
+  .hero .prods{display:flex;flex-direction:column;gap:0;margin:16px 0 32px}
+  .hero .prods li,.hero .prods li + li{font-size:16px;font-weight:600;padding:5px 0 5px 26px;line-height:1.35;white-space:normal}
+  .hero .prods li::before{left:2px;top:5px;font-size:15px;color:var(--plum)}
+  .trust{margin-top:18px}
+}
+/* logo do curso */
+.logo img{display:block;height:92px;width:auto}
+.topbar{padding-top:34px;padding-bottom:18px}
+.hero-grid{margin-top:34px}
+@media (max-width:640px){.logo img{height:68px}.topbar{padding-top:22px;padding-bottom:10px}.hero-grid{margin-top:28px}}
+/* logo centralizado, maior */
+.topbar{flex-direction:column;justify-content:center;gap:12px;padding-top:40px;padding-bottom:8px}
+.topbar .caps{display:block;font-size:11px;color:var(--muted)}
+.logo img{height:118px}
+.hero-grid{margin-top:40px}
+.hero-pic figcaption{margin-top:12px;font-size:15px;color:var(--muted);text-align:left}
+.hero-pic figcaption strong{color:var(--ink)}
+@media (max-width:640px){.topbar{padding-top:26px;gap:10px}.topbar .caps{display:block;font-size:10px;letter-spacing:.28em}.logo img{height:88px}.hero-grid{margin-top:32px}}
+/* bônus antes da oferta */
+.bonus-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:10px}
+.bonus-item{padding:32px 30px 34px 0;border-bottom:1px solid var(--line)}
+.bonus-item:not(:nth-child(3n+1)){padding-left:30px;border-left:1px solid var(--line)}
+.bonus-item .caps{font-size:12px;color:var(--plum);letter-spacing:.2em}
+.bonus-item h3{font-size:24px;line-height:1.2;font-weight:700;color:var(--ink);margin:12px 0 10px}
+.bonus-item p{font-size:18px;line-height:1.5}
+/* card da oferta mais escaneável */
+.offer .inc li::before{color:var(--plum)}
+.offer .inc{margin-top:14px}
+.oc-bonus li{display:flex;justify-content:space-between;align-items:baseline;gap:18px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.oc-bonus li span:first-child{min-width:0}
+.oc-bonus li span:last-child{flex-shrink:0;font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--plum);white-space:nowrap}
+.oc-choose{margin-top:38px;text-align:center}
+.offer .plans{margin-top:14px}
+.plan{text-align:center;align-items:center}
+.plan .caps{font-size:13px;color:var(--ink);font-weight:700}
+.plan .btn{width:100%}
+.garantia{margin-top:30px;padding-top:24px;border-top:1px solid var(--line);font-size:16px;color:var(--muted)}
+.garantia b{display:block;font-size:17px;color:var(--ink);margin-bottom:4px}
+@media (max-width:900px){.bonus-grid{grid-template-columns:1fr 1fr}.bonus-item:not(:nth-child(3n+1)){padding-left:0;border-left:0}.bonus-item:nth-child(2n){padding-left:26px;border-left:1px solid var(--line)}}
+@media (max-width:640px){.bonus-grid{grid-template-columns:1fr}.bonus-item,.bonus-item:nth-child(2n){padding:24px 0;border-left:0}.bonus-item h3{font-size:21px}.bonus-item p{font-size:17px}.oc-bonus li{font-size:15px}}
+/* PADRÃO VISUAL "etiqueta" (aprovado pelo Joao em 6/12/2026): rótulo curto em caixa alta,
+   verde médio, com marca-texto branco atrás. Usar com .etiqueta em qualquer página da ECB. */
+.etiqueta,.quem h3{display:inline-block;font-size:14px;font-weight:700;line-height:1.3;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:var(--white);padding:5px 10px 4px}
+.quem h3{margin-bottom:16px}
+.quem .yes li::before,.quem div:first-child li::before{color:var(--plum)}
+.quem li::before,.quem .no li::before{color:var(--plum)}
+/* fecho do "para quem": caixa verde-escura */
+.quem + .closing,.sec .closing{background:var(--ink);color:var(--bg);padding:34px 40px;max-width:860px;margin-top:56px;font-weight:500}
+.sec .closing .u{text-decoration-color:var(--bg)}
+.sec .closing{font-size:19px;line-height:1.55}
+@media (max-width:640px){.sec .closing{padding:24px 22px;margin-top:40px;font-size:18px}}
+/* HIERARQUIA (regra do Joao, 6/12): subtítulo de bloco (h3) bem distinto do título da seção (h2):
+   menor e mais pesado. h2 46px/700 · h3 21px/800 */
+.step h3,.card h3,.bonus-item h3{font-size:21px;font-weight:800;line-height:1.25;letter-spacing:0}
+.step h3{margin:12px 0 10px}
+@media (max-width:640px){.step h3,.card h3,.bonus-item h3{font-size:19px}}
+/* bônus em linhas (7 itens) */
+.bonus .h2{max-width:900px}
+.bonus-list{border-top:1px solid var(--line);margin-top:10px}
+.bonus-row{display:grid;grid-template-columns:130px 320px 1fr;gap:28px;align-items:baseline;padding:26px 0;border-bottom:1px solid var(--line)}
+.bonus-row .caps{font-size:12px;color:var(--plum);letter-spacing:.2em}
+.bonus-row h3{font-size:21px;font-weight:800;line-height:1.25}
+.bonus-row p{font-size:18px;line-height:1.55}
+@media (max-width:900px){.bonus-row{grid-template-columns:110px 1fr}.bonus-row p{grid-column:2}}
+@media (max-width:640px){.bonus-row{display:block;padding:22px 0}.bonus-row h3{font-size:19px;margin:8px 0 6px}.bonus-row p{font-size:17px}}
+.offer .inc li{line-height:1.5}
+/* card da oferta: logo no lugar do nome, bônus numa caixa */
+.oc-logo{padding-bottom:10px;text-align:center}
+.oc-logo img{height:120px;width:auto;display:inline-block}
+.oc-bonus-box{background:var(--alt);padding:20px 24px 14px;margin-top:28px}
+.oc-bonus-box .oc-label{margin:0 0 6px;color:var(--plum)}
+.oc-bonus-box .oc-bonus li{border-bottom-color:#c4cfbf}
+.oc-bonus-box .oc-bonus li:last-child{border-bottom:0}
+@media (max-width:640px){.oc-logo img{height:96px}.oc-bonus-box{padding:16px 16px 10px;margin-left:-4px;margin-right:-4px}}
+/* "é para você" com mais peso que "não é" */
+.quem{grid-template-columns:1.25fr 1fr;align-items:start}
+.quem .yes{background:var(--white);padding:34px 36px 18px}
+.quem .yes .etiqueta{background:var(--ink);color:var(--bg)}
+.quem .yes li{border-top-color:var(--line)}
+.quem .yes li:first-child{border-top:0}
+.quem .no{padding-top:34px}
+.quem .no li{font-size:17px}
+@media (max-width:900px){.quem{grid-template-columns:1fr}.quem .no{padding-top:0}}
+@media (max-width:640px){.quem .yes{padding:26px 20px 10px;margin:0 -4px}.quem .no li{font-size:16px}}
+/* caixa de bônus do card: off-white com linha ameixa (não compete com o preço) */
+.oc-bonus-box{background:var(--bg);border-left:3px solid var(--plum)}
+.oc-bonus-box .oc-bonus li{border-bottom-color:var(--line)}
+.oc-bonus-box .oc-bonus li span:last-child{font-size:13px;letter-spacing:.08em}
+/* bônus: só a linha lateral, sem fundo, para não competir com os planos */
+.oc-bonus-box{background:none;padding:6px 0 4px 22px;margin-top:30px}
+/* Bella: fotos de 2019 em fileira, texto embaixo (substitui a foto redonda) */
+.prof .wrap{display:block;max-width:1000px}
+.fotos-2019{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:6px 0 40px}
+.fotos-2019 img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:0}
+.prof .prose{max-width:760px}
+@media (max-width:640px){.fotos-2019{gap:8px;margin-bottom:28px}}
+/* faixa de stories (arrastável) */
+.stories{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(24px,calc((100vw - 1120px)/2)) 14px;scroll-padding-inline:max(24px,calc((100vw - 1120px)/2));scrollbar-width:thin}
+.story{flex:0 0 250px;aspect-ratio:9/16;object-fit:cover;scroll-snap-align:start;border-radius:0}
+.story.ph{font-size:13px}
+.bastidores .lead{margin-bottom:30px}
+@media (max-width:640px){.stories{gap:10px;padding:4px 20px 12px;scroll-padding-inline:20px}.story{flex-basis:58%}}
+
+/* mídia: vídeos dos cards, stories com legenda, topo */
+.card video{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:var(--alt)}
+.story{margin:0;flex:0 0 250px;aspect-ratio:auto;scroll-snap-align:start}
+.story img,.story video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:var(--alt)}
+.story figcaption{font-size:14px;font-weight:600;line-height:1.35;color:var(--muted);margin-top:10px}
+.uten img{aspect-ratio:auto;height:auto}
+.hero-pic img{display:block;object-position:47% 50%}
+@media (max-width:640px){.story{flex-basis:58%}.story figcaption{font-size:13px}}
+</style>
+</head>
+<body>
+
+<!-- ================= TOPO ================= -->
+<header class="hero" id="topo">
+  <div class="wrap topbar">
+    <a class="logo" href="#topo"><img src="img/logo-mpcn.png" alt="Meus Primeiros Cosméticos Naturais" width="670" height="354"></a>
+    <span class="caps">Escola Corpo Botânico</span>
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Troque os cosméticos do dia a dia por <em class="hl">versões naturais feitas por você</em>, que fazem bem pro seu corpo e pro planeta.</h1>
+      <p class="sub">Um curso direto ao ponto, para quem está começando do zero. Você aprende o essencial sobre os ingredientes e <strong>faz junto comigo 5 cosméticos naturais e veganos:</strong></p>
+      <ul class="chips prods"><li>Shampoo sólido</li><li>Condicionador sólido</li><li>Desodorante</li><li>Manteiga corporal</li><li>Bálsamo labial</li></ul>
+      <a class="btn" href="#oferta">QUERO COMEÇAR</a>
+      <ul class="trust"><li>Para iniciantes</li><li>Aulas gravadas</li><li aria-hidden="true" class="br"></li><li>Grupo de dúvidas com a Bella</li><li>7 dias de garantia</li></ul>
+    </div>
+    <figure class="hero-pic"><img src="img/hero-bella.jpg" alt="Bella sorrindo atrás da bancada, com ingredientes e utensílios, e prateleiras de vidros ao fundo" width="1280" height="722" fetchpriority="high"></figure>
+  </div>
+</header>
+
+<!-- ================= OS 5 COSMÉTICOS ================= -->
+<section class="sec white" id="cosmeticos">
+  <div class="wrap">
+    <h2 class="h2">Os 5 cosméticos que você vai fazer</h2>
+    <p class="lead">Cosméticos sólidos e sem água: mais concentrados, mais duráveis e com menos embalagem.</p>
+    <div class="grid5">
+      <article class="card">
+        <video class="lazyvid" data-src="img/cos-shampoo.mp4" poster="img/cos-shampoo.jpg" muted loop playsinline preload="none" aria-label="Barras de shampoo sólido sendo prensadas e desenformadas"></video>
+        <div class="txt"><h3>Shampoo sólido</h3>
+        <p>Uma tarde na cozinha e a casa tem shampoo pra 2 pessoas o ano todo.</p></div>
+        <ul class="meta"><li>Preparo<b>50 min</b></li><li>Uma barra dura<b>cerca de 2 meses</b></li><li>Ingredientes<b>R$8</b></li><li>Comprado<b>R$40 a 60</b></li></ul>
+      </article>
+      <article class="card">
+        <video class="lazyvid" data-src="img/cos-condicionador.mp4" poster="img/cos-condicionador.jpg" muted loop playsinline preload="none" aria-label="Barra de condicionador sólido sendo usada no banho"></video>
+        <div class="txt"><h3>Condicionador sólido</h3>
+        <p>Em cerca de 30 minutos você faz condicionador para 2 pessoas usarem por 1 ano.</p></div>
+        <ul class="meta"><li>Preparo<b>30 min</b></li><li>Uma barra dura<b>cerca de 3 meses</b></li><li>Ingredientes<b>R$6</b></li><li>Comprado<b>R$40 a 60</b></li></ul>
+      </article>
+      <article class="card">
+        <video class="lazyvid" data-src="img/cos-desodorante.mp4" poster="img/cos-desodorante.jpg" muted loop playsinline preload="none" aria-label="Bella mostrando o desodorante em barra"></video>
+        <div class="txt"><h3>Desodorante, em 3 formatos</h3>
+        <p>Barra, sólido ou pastoso: você escolhe o que combina com você.</p></div>
+        <ul class="meta"><li>Preparo<b>40 min</b></li><li>A barra dura<b>cerca de 5 meses</b></li><li>Ingredientes<b>R$5</b></li><li>Comprado<b>R$45 a 80</b></li></ul>
+      </article>
+      <article class="card">
+        <video class="lazyvid" data-src="img/cos-manteiga.mp4" poster="img/cos-manteiga.jpg" muted loop playsinline preload="none" aria-label="Manteiga corporal sendo batida até ficar cremosa"></video>
+        <div class="txt"><h3>Manteiga corporal</h3>
+        <p>Dá pra fazer um potão para a família toda, e é o cosmético que as alunas mais gostam de dar de presente.</p></div>
+        <ul class="meta"><li>Preparo<b>1h</b></li><li>Um pote dura<b>cerca de 2 meses</b></li><li>Ingredientes<b>R$8</b></li><li>Comprada<b>R$45 a 80</b></li></ul>
+      </article>
+      <article class="card">
+        <video class="lazyvid" data-src="img/cos-balsamo.mp4" poster="img/cos-balsamo.jpg" muted loop playsinline preload="none" aria-label="Bálsamo labial sendo preparado e despejado nas latinhas"></video>
+        <div class="txt"><h3>Bálsamo labial</h3>
+        <p>O mais fácil de fazer, e um ótimo primeiro cosmético pra quem nunca fez nenhum.</p></div>
+        <ul class="meta"><li>Preparo<b>cerca de 15 min</b></li><li>Um vidrinho dura<b>cerca de 4 meses</b></li><li>Ingredientes<b>R$2</b></li><li>Comprado<b>R$30 a 50</b></li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PARA QUEM ================= -->
+<section class="sec sage">
+  <div class="wrap">
+    <h2 class="h2">Para quem é o curso</h2>
+    <div class="quem">
+      <div class="yes">
+        <h3 class="etiqueta">É para você se:</h3>
+        <ul>
+          <li><strong>nunca fez um cosmético</strong>, ou já tentou receita da internet e não deu certo;</li>
+          <li>quer trocar os produtos do dia a dia por <strong>versões naturais feitas por você</strong>;</li>
+          <li>quer entender <strong>o porquê de cada ingrediente</strong>, sem rodeios, e colocar a mão na massa logo;</li>
+          <li>sonha em <strong>ter uma marca</strong> um dia e quer começar pela base: entender de verdade o que está fazendo.</li>
+        </ul>
+      </div>
+      <div class="no">
+        <h3 class="etiqueta">Não é para você se:</h3>
+        <ul>
+          <li>já formula cosméticos e procura <strong>técnicas avançadas</strong>;</li>
+          <li>quer aprender <strong>sabonete (saboaria), cremes, loções ou produtos líquidos</strong> (o curso ensina só cosméticos sem água, e não inclui saboaria);</li>
+          <li>procura um <strong>curso de negócio</strong>, com marketing, precificação e vendas (isso não está no curso).</li>
+        </ul>
+      </div>
+    </div>
+    <p class="closing">O MPCN é um ótimo primeiro passo. Ele é curto e direto ao ponto de propósito, mas <span class="u">não é raso</span>: você entende o que cada ingrediente faz nas fórmulas, por que está ali e começa a desenvolver autonomia para fazer suas próprias criações.</p>
+  </div>
+</section>
+
+<!-- ================= QUANTO CUSTA COMEÇAR ================= -->
+<section class="sec white custo">
+  <div class="wrap">
+    <div>
+      <h2 class="h2">Quanto custa começar</h2>
+      <figure class="uten"><img alt="Vista de cima dos ingredientes em béqueres e dos utensílios: panela, espátula, colher e balança de precisão" width="1200" height="686" loading="lazy" src="img/utensilios.jpg"/></figure>
+    </div>
+    <div class="prose">
+      <p>Com cerca de <strong>R$250 em matéria-prima você faz 3 unidades de cada um dos 5 cosméticos</strong>. E 3 unidades é bastante coisa: aqui em casa, uma barra de shampoo dura uns 2 meses, o condicionador 3 e o desodorante uns 5.</p>
+      <p>E quase tudo você já tem na cozinha: panela, tigelas, colher e uma batedeira de bolo comum. A única coisa que talvez você precise comprar é uma <strong>balança de precisão</strong>, que custa em torno de R$30.</p>
+      <p>A lista de compras do curso foi pensada para os mesmos ingredientes servirem em várias receitas, então <strong>nada fica parado no armário</strong>. E dá para começar com menos, fazendo 1 ou 2 cosméticos primeiro.</p>
+      <p>Os óleos essenciais são o item mais caro da lista. Mas dá para começar sem eles, ou escolher um só e usar em todos os cosméticos.</p>
+      <p class="economia">Nas minhas contas, fazendo em casa você economiza em torno de <strong>R$850 por ano</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= COMO FUNCIONA ================= -->
+<section class="sec pearl">
+  <div class="wrap">
+    <h2 class="h2">Como funciona o curso</h2>
+    <p class="lead">Para cada cosmético você recebe uma <strong>fórmula-base testada</strong>. A partir dela, aprende a fazer do seu jeito.</p>
+    <div class="steps">
+      <div class="step"><span class="caps">Passo 1</span><h3>Você entende os ingredientes</h3><p>O que fazem os óleos vegetais, as manteigas e os óleos essenciais, e <strong>por que cada um está na fórmula</strong>. Sem decorar nada.</p></div>
+      <div class="step"><span class="caps">Passo 2</span><h3>Você faz junto comigo</h3><p>Cada fórmula-base preparada <strong>passo a passo, em vídeo</strong>, do primeiro ingrediente ao produto pronto.</p></div>
+      <div class="step"><span class="caps">Passo 3</span><h3>Você personaliza</h3><p>Aprende as <strong>substituições possíveis</strong> em cada fórmula e, numa aula sobre pirâmide olfativa, como combinar óleos essenciais para criar seus próprios aromas. É uma base, não um curso de perfumaria, mas suficiente para dar os primeiros passos para formular por conta própria.</p></div>
+    </div>
+    <p class="grupo">E no grupo de alunas no WhatsApp <strong>eu te ajudo</strong> a ir além nas suas personalizações: deixar o shampoo mais nutritivo, por exemplo, ou trocar um ingrediente que você não encontrou.</p>
+  </div>
+</section>
+
+<!-- ================= DEPOIMENTOS ================= -->
+<section class="sec sage">
+  <div class="wrap">
+    <h2 class="h2">Como as alunas <em class="hl">estão se sentindo</em></h2>
+    <p class="lead">Essas são algumas das mensagens que as alunas mandam no grupo. Toda vez que chega a foto de um primeiro shampoo, eu fico feliz junto.</p>
+    <div class="prints">
+      <figure class="print"><img alt="Aluna conta que vivia há 10 anos com o sonho de produzir os próprios cosméticos e está realizada" loading="lazy" src="img/prints/print-11.jpg"/></figure>
+      <figure class="print"><img alt="Aluna mostra shampoos sólidos verdes e conta que o desodorante é cheiroso e funciona" loading="lazy" src="img/prints/print-04.jpg"/></figure>
+      <figure class="print"><img alt="Aluna fez a manteiga nutritiva e vai dar de presente para a avó" loading="lazy" src="img/prints/print-09.jpg"/></figure>
+      <figure class="print"><img alt="Aluna mostra shampoos sólidos ao lado de um vaso de rosas: não vivo mais sem os meus" loading="lazy" src="img/prints/print-08.jpg"/></figure>
+      <figure class="print"><img alt="Aluna agradece o suporte e diz que está amando aprender" loading="lazy" src="img/prints/print-12.jpg"/></figure>
+      <figure class="print"><img alt="Aluna mostra condicionador sólido feito no teste" loading="lazy" src="img/prints/print-02.jpg"/></figure>
+      <figure class="print"><img alt="Aluna mostra manteiga batida com textura cremosa" loading="lazy" src="img/prints/print-01.jpg"/></figure>
+      <figure class="print"><img alt="Aluna mostra os primeiros shampoos sólidos em formato de flor" loading="lazy" src="img/prints/print-05.jpg"/></figure>
+      <figure class="print"><img alt="Aluna mostra potes de desodorante: já usei e aprovei" loading="lazy" src="img/prints/print-06.jpg"/></figure>
+      <figure class="print"><img alt="Aluna mostra seus primeiros shampoos sólidos verdes" loading="lazy" src="img/prints/print-07.jpg"/></figure>
+      <figure class="print"><img alt="Aluna agradece: é inspirador" loading="lazy" src="img/prints/print-10.jpg"/></figure>
+    </div>
+    <p class="prints-hint">Arraste para o lado para ver mais →</p>
+  </div>
+</section>
+
+<!-- ================= BELLA ================= -->
+<section class="sec pearl prof">
+  <div class="wrap">
+    <h2 class="h2">Oi, eu sou a Bella</h2>
+    <div class="fotos-2019">
+      <img src="img/bella-2019-1.jpg" alt="Bella em 2019, de touca, óculos de proteção e máscara, pronta para fazer cosméticos" width="448" height="576" loading="lazy">
+      <img src="img/bella-2019-2.jpg" alt="A pequena bancada de 2019: fogareiro, panela antiga, potes de ingredientes e a apostila de uma aula" width="416" height="576" loading="lazy">
+      <img src="img/bella-2019-3.jpg" alt="Um dos primeiros cosméticos da Bella, na palma da mão" width="434" height="576" loading="lazy">
+    </div>
+    <div class="prose">
+      <p>Essa sou eu lá em 2019, na pequena mesa do meu quarto, dentro de um apê de 40m². Eu tinha uma panela antiga, poucos ingredientes e um sonho: trocar os mil potes de plástico do meu banheiro por cosméticos feitos por mim.</p>
+      <p>Deu certo. Em pouco tempo eu já fazia tudo o que usava no dia a dia e presenteava família e amigos. Em 2024, isso virou a minha marca, a <a href="https://www.instagram.com/eusoulalquimias">Eu Soul</a>.</p>
+      <p><strong>O MPCN é o curso que eu queria ter feito naquela época:</strong> o essencial, sem complicação, para você fazer seus primeiros cosméticos e ganhar confiança para os próximos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DIA A DIA (stories) ================= -->
+<section class="sec white bastidores">
+  <div class="wrap">
+    <h2 class="h2">Um pouco do <em class="hl">meu dia a dia</em></h2>
+    <p class="lead">Direto do meu Instagram: testes, receitas e muita mão na massa com cosmética natural.</p>
+  </div>
+  <div class="stories">
+    <figure class="story"><img src="img/story-01.jpg" alt="Bella equilibrando na cabeça uma bandeja com condicionadores sólidos" width="540" height="960" loading="lazy"><figcaption>Dia de produção</figcaption></figure>
+    <figure class="story"><img src="img/story-02.jpg" alt="Mensagem de cliente elogiando o desodorante em barra, que dura o dia todo, até no futevôlei" width="540" height="960" loading="lazy"><figcaption>Feedback do desodorante</figcaption></figure>
+    <figure class="story"><img src="img/story-03.jpg" alt="Bella ao lado de dezenas de shampoos sólidos recém-prensados" width="540" height="960" loading="lazy"><figcaption>Prensando 40 shampoos</figcaption></figure>
+    <figure class="story"><video class="lazyvid" data-src="img/story-04.mp4" poster="img/story-04.jpg" muted loop playsinline preload="none" aria-label="Manteiga corporal sendo batida, com o feedback de uma cliente"></video><figcaption>Feedback da manteiga</figcaption></figure>
+    <figure class="story"><img src="img/story-05.jpg" alt="Bella sorrindo no meio de uma parede de caixas de pedidos" width="540" height="960" loading="lazy"><figcaption>Pedidos prontos para envio</figcaption></figure>
+  </div>
+</section>
+
+<!-- ================= BÔNUS ================= -->
+<section class="sec white bonus">
+  <div class="wrap">
+    <h2 class="h2">Além disso, ainda vou te dar como bônus acesso a ferramentas que vão <em class="hl">facilitar muito a sua vida</em></h2>
+    <div class="bonus-list">
+      <div class="bonus-row"><span class="caps">Bônus 01</span><h3>Lista de fornecedores</h3><p>Fornecedores <strong>confiáveis e com bom custo-benefício</strong>, com meus comentários pessoais, para você não gastar horas pesquisando quem é sério e quem vai te vender ingrediente adulterado. São lojas online que entregam em todo o Brasil.</p></div>
+      <div class="bonus-row"><span class="caps">Bônus 02</span><h3>Lista de compras otimizada</h3><p>De matérias-primas e utensílios, para você saber exatamente o que comprar, sem desperdício e sem aquela sensação de estar perdida em mil links de lojas.</p></div>
+      <div class="bonus-row"><span class="caps">Bônus 03</span><h3>Calculadora de receitas e de compras</h3><p>Na de receitas, você diz quanto quer produzir e o peso final do seu cosmético, e ela transforma automaticamente as porcentagens da fórmula em gramas de cada ingrediente. Na de compras, você fala o que quer fazer e ela monta a lista de compras completa. Literalmente não tem como errar.</p></div>
+      <div class="bonus-row"><span class="caps">Bônus 04</span><h3>Tabela com 47 ingredientes</h3><p>Tabela de propriedades com 24 óleos essenciais, 15 óleos vegetais e 8 manteigas vegetais, com características, usos comuns e contraindicações.</p></div>
+      <div class="bonus-row"><span class="caps">Bônus 05</span><h3>Checklist</h3><p>Para não esquecer nada antes de colocar a mão na massa.</p></div>
+      <div class="bonus-row"><span class="caps">Bônus 06</span><h3>Álcool 70º para limpeza</h3><p>Como fazer o seu próprio álcool 70º, usando álcool de cereais.</p></div>
+      <div class="bonus-row"><span class="caps">Bônus 07</span><h3>Conversor de óleos essenciais</h3><p>De gramas (peso) para gotas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OFERTA ================= -->
+<section class="final" id="oferta">
+  <div class="wrap">
+    <h2 class="h2">Tudo o que você recebe</h2>
+    <div class="offer">
+      <p class="oc-name oc-logo"><img src="img/logo-mpcn.png" alt="Meus Primeiros Cosméticos Naturais" width="670" height="354"></p>
+      <ul class="inc">
+        <li><strong>Aulas passo a passo para fazer shampoo sólido, condicionador sólido, desodorante, manteiga corporal e bálsamo labial</strong>, do zero, com fórmulas-base naturais e veganas e todo o processo explicado de forma simples.</li>
+        <li><strong>Aulas sobre os ingredientes:</strong> você entende as principais matérias-primas da cosmética natural (óleos vegetais, manteigas e óleos essenciais), suas funções e como combiná-las.</li>
+        <li><strong>Substituições e aromas:</strong> aprenda a adaptar as fórmulas, fazer substituições seguras e criar seus próprios aromas com base na pirâmide olfativa.</li>
+        <li><strong>Grupo de dúvidas no WhatsApp</strong>, direto comigo.</li>
+      </ul>
+      <div class="oc-bonus-box">
+      <p class="oc-label">+ 7 bônus</p>
+      <ul class="oc-bonus">
+        <li><span>Lista de fornecedores</span><span>01</span></li>
+        <li><span>Lista de compras otimizada</span><span>02</span></li>
+        <li><span>Calculadora de receitas e de compras</span><span>03</span></li>
+        <li><span>Tabela com 47 ingredientes</span><span>04</span></li>
+        <li><span>Checklist</span><span>05</span></li>
+        <li><span>Álcool 70º para limpeza</span><span>06</span></li>
+        <li><span>Conversor de óleos essenciais</span><span>07</span></li>
+      </ul>
+      </div>
+      <p class="oc-label oc-choose">Escolha o seu acesso</p>
+      <div class="plans">
+        <div class="plan">
+          <span class="caps">1 ano de acesso</span>
+          <strong><small>R$</small>197</strong>
+          <span class="inst">ou 6x de R$36,96</span>
+          <a class="btn js-checkout" data-plan="1ano" data-value="197" href="https://pay.hotmart.com/T101547153M?off=ajuk6fev">QUERO 1 ANO DE ACESSO</a>
+        </div>
+        <div class="plan">
+          <span class="caps">Acesso vitalício</span>
+          <strong><small>R$</small>247</strong>
+          <span class="inst">ou 6x de R$46,34</span>
+          <a class="btn js-checkout" data-plan="vitalicio" data-value="247" href="https://pay.hotmart.com/T101547153M?off=47wgiyoo">QUERO ACESSO VITALÍCIO</a>
+        </div>
+      </div>
+      <p class="garantia"><b>7 dias de garantia</b>Assista às primeiras aulas e faça seu primeiro cosmético. Se não for o que você esperava, peça o reembolso direto na plataforma, sem justificativa.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="sec pearl">
+  <div class="wrap faq">
+    <h2 class="h2">Perguntas frequentes</h2>
+    <details><summary>Preciso ter experiência?</summary><p>Não. O curso foi feito para quem está começando do zero.</p></details>
+    <details><summary>As aulas são ao vivo?</summary><p>Não. São gravadas, você assiste quando quiser, e tira dúvidas no grupo de WhatsApp.</p></details>
+    <details><summary>As receitas são fixas ou posso adaptar?</summary><p>Você aprende uma fórmula-base para cada cosmético e as substituições possíveis em cada uma. Se quiser personalizar além disso, eu te ajudo no grupo.</p></details>
+    <details><summary>O curso ensina a fazer sabonete?</summary><p>Não. Saboaria é um processo diferente e não está no MPCN. Os 5 cosméticos do curso são shampoo, condicionador, desodorante, manteiga corporal e bálsamo labial.</p></details>
+    <details><summary>Os produtos são naturais e veganos?</summary><p>Sim. Todas as receitas usam só ingredientes de origem natural e vegetal.</p></details>
+    <details><summary>Posso vender o que eu fizer?</summary><p>As fórmulas servem para presentear e até para começar a vender: são cosméticos sem água, que se encaixam na nova categoria de cosméticos artesanais da Anvisa. Mas o foco do curso é aprender a fazer, não montar um negócio.</p></details>
+    <p class="zap">Ainda com dúvida? <a class="js-zap" href="https://wa.me/5521996186534">Fale comigo no WhatsApp.</a></p>
+  </div>
+</section>
+
+<footer>
+  <span class="caps">Escola Corpo Botânico</span>
+  <p>© 2026 · Todos os direitos reservados</p>
+</footer>
+
+<div class="sticky" id="sticky">
+  <div class="p"><small>A partir de</small>R$197<span>ou 6x de R$36,96</span></div>
+  <a class="btn" href="#oferta">QUERO COMEÇAR</a>
+</div>
+
+<script>
+{
+  // Checkout: repassa UTMs e parâmetros da URL (src, sck, utm_*) para a Hotmart
+  const params = new URLSearchParams(location.search).toString();
+  const base = {"1ano": window.HOTMART_1ANO, "vitalicio": window.HOTMART_VITALICIO};
+  document.querySelectorAll('.js-checkout').forEach(a => {
+    const b = base[a.dataset.plan];
+    if (b) a.href = params ? b + (b.includes('?') ? '&' : '?') + params : b;
+    a.addEventListener('click', () => {
+      if (window.fbq) fbq('track', 'InitiateCheckout', {content_name: 'Meus Primeiros Cosméticos Naturais', value: Number(a.dataset.value), currency: 'BRL'});
+    });
+  });
+  document.querySelectorAll('.js-zap').forEach(a => { if (window.WHATSAPP_URL) a.href = window.WHATSAPP_URL; });
+
+  // Barra fixa do celular: aparece depois do topo e some na oferta
+  const bar = document.getElementById('sticky');
+  let heroOut = false, ofertaIn = false;
+  const upd = () => bar.classList.toggle('show', heroOut && !ofertaIn);
+  const heroObs = new IntersectionObserver(e => { heroOut = !e[0].isIntersecting; upd(); });
+  heroObs.observe(document.getElementById('topo'));
+  const ofObs = new IntersectionObserver(e => { ofertaIn = e[0].isIntersecting; upd(); });
+  ofObs.observe(document.getElementById('oferta'));
+}
+</script>
+
+<script>
+// Vídeos leves: só baixam quando chegam perto da tela e só tocam enquanto aparecem
+{
+  const vids = document.querySelectorAll('video.lazyvid');
+  const load = v => { if (!v.src) { v.src = v.dataset.src; } };
+  if ('IntersectionObserver' in window) {
+    const near = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { load(e.target); near.unobserve(e.target); } }), {rootMargin: '300px 300px'});
+    const vis = new IntersectionObserver(es => es.forEach(e => { const v = e.target; if (e.isIntersecting) { load(v); v.play().catch(() => {}); } else v.pause(); }), {threshold: 0.25});
+    vids.forEach(v => { near.observe(v); vis.observe(v); });
+  } else vids.forEach(v => { load(v); v.play().catch(() => {}); });
+}
+</script>
+</body>
+</html>
