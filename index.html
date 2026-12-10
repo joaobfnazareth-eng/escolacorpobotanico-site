@@ -39,11 +39,12 @@ h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 /* Destaque do momento */
 .destaque{padding-top:14px}
-.destaque .card{position:relative}
+.destaque .topo{padding:20px 20px 16px}
+.destaque .selo{display:inline-block;background:var(--plum);color:#fff;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 11px 5px}
+.destaque h2{font-size:30px;line-height:1.1;font-weight:800;margin:12px 0 0}
 .destaque .card img{aspect-ratio:16/10}
-.destaque .selo{position:absolute;left:14px;top:14px;background:var(--plum);color:#fff;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px 6px}
-.destaque .txt{padding:20px 20px 22px}
-.destaque h2{font-size:26px;margin:6px 0 8px}
+.destaque .txt{padding:18px 20px 22px}
+.destaque .btn{margin-top:18px}
 .destaque .btn{background:var(--plum)}
 .destaque .btn:hover{background:var(--plum-h)}
 
@@ -51,7 +52,6 @@ h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .explore{padding:26px 0 10px}
 .explore-tit{text-align:center;margin-bottom:14px}
 .explore-tit h2{font-size:28px;line-height:1.15;font-weight:700}
-.explore-tit p{margin-top:4px;font-size:16px;color:var(--muted)}
 .explore-tit .seta{display:block;margin:6px auto 0;width:22px;height:22px;color:var(--muted)}
 .lista{display:grid;gap:22px}
 
@@ -72,11 +72,12 @@ footer small{display:block;margin-top:10px;font-size:13px}
   header.wrap{padding-top:40px}
   .marca img{width:110px;height:110px}
   .destaque{padding-top:26px}
-  .destaque .card{flex-direction:row}
-  .destaque .card > a{flex:0 0 56%}
+  .destaque .card{display:grid;grid-template-columns:56% 1fr;grid-template-rows:1fr auto}
+  .destaque .foto{grid-column:1;grid-row:1/3}
   .destaque .card img{height:100%;aspect-ratio:auto;min-height:340px}
-  .destaque .txt{padding:40px 40px;justify-content:center}
-  .destaque h2{font-size:36px}
+  .destaque .topo{grid-column:2;grid-row:1;align-self:end;padding:40px 40px 0}
+  .destaque .txt{grid-column:2;grid-row:2;padding:16px 40px 40px}
+  .destaque h2{font-size:40px}
   .destaque p{flex:0}
   .destaque .btn{align-self:flex-start;padding:17px 36px}
   .explore{padding-top:44px}
@@ -97,11 +98,12 @@ footer small{display:block;margin-top:10px;font-size:13px}
 
   <section class="destaque" aria-label="Destaque">
     <article class="card">
-      <a class="js-link" href="/carnavalnatural/" tabindex="-1"><img src="img/home-carnaval.jpg" alt="Bella sorrindo e mostrando um frasco de iluminador dourado" width="900" height="675"></a>
-      <span class="selo">Novo curso</span>
-      <div class="txt">
-        <span class="tipo">Curso online</span>
+      <div class="topo">
+        <span class="selo">Novo curso</span>
         <h2>Carnaval Natural</h2>
+      </div>
+      <a class="foto js-link" href="/carnavalnatural/" tabindex="-1"><img src="img/home-carnaval.jpg" alt="Bella sorrindo e mostrando um frasco de iluminador dourado" width="900" height="675"></a>
+      <div class="txt">
         <p>Aprenda a fazer sua própria maquiagem natural para o Carnaval: bioglitter, sombra multifuncional, iluminador corporal e gloss.</p>
         <a class="btn js-link" href="/carnavalnatural/">Saiba mais</a>
       </div>
@@ -111,7 +113,6 @@ footer small{display:block;margin-top:10px;font-size:13px}
   <section class="explore">
     <div class="explore-tit">
       <h2>Explore também</h2>
-      <p>Mais cursos e e-books da escola</p>
       <svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
     </div>
     <div class="lista">
