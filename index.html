@@ -32,100 +32,101 @@ img{display:block;max-width:100%}
 a{color:inherit}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
 
-header.wrap{text-align:center;padding-top:40px;padding-bottom:8px}
+header.wrap{text-align:center;padding-top:18px;padding-bottom:0}
 .marca{display:inline-block;text-decoration:none}
-.marca img{width:120px;height:120px}
-.marca .nome{display:block;font-size:26px;font-weight:800;letter-spacing:.01em;color:var(--ink);line-height:1.1}
-.marca .tag{display:block;margin-bottom:6px;font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--muted)}
-h1{font-size:30px;line-height:1.15;font-weight:700;margin:40px 0 0}
+.marca img{width:76px;height:76px}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
-.grupo{padding:34px 0 10px}
-.rotulo{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);padding-bottom:12px;border-bottom:1px solid #b9c6b3;margin-bottom:22px}
+/* Destaque do momento */
+.destaque{padding-top:14px}
+.destaque .card{position:relative}
+.destaque .card img{aspect-ratio:16/10}
+.destaque .selo{position:absolute;left:14px;top:14px;background:var(--plum);color:#fff;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px 6px}
+.destaque .txt{padding:20px 20px 22px}
+.destaque h2{font-size:26px;margin:6px 0 8px}
+.destaque .btn{background:var(--plum)}
+.destaque .btn:hover{background:var(--plum-h)}
+
+/* Explore também */
+.explore{padding:22px 0 10px}
 .lista{display:grid;gap:22px}
 
 .card{background:var(--white);display:flex;flex-direction:column}
 .card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .card .txt{padding:22px 22px 26px;display:flex;flex-direction:column;flex:1}
 .tipo{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.card h2{font-size:24px;line-height:1.2;font-weight:800;color:var(--ink);margin:8px 0 10px}
-.card p{font-size:17px}
+.card h2,.card h3{font-size:22px;line-height:1.2;font-weight:800;color:var(--ink);margin:8px 0 10px}
+.card p{font-size:17px;flex:1}
 .btn{display:block;margin-top:22px;background:var(--ink);color:#fff;text-decoration:none;text-align:center;font-weight:700;letter-spacing:.1em;font-size:14px;text-transform:uppercase;padding:17px 20px;border-radius:999px;transition:background .15s}
 .btn:hover{background:var(--muted)}
-
-/* Em breve: foto apagada + selo */
-.breve .foto{position:relative}
-.selo{position:absolute;left:16px;top:16px;background:var(--ink);color:var(--bg);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:7px 12px 6px}
-
-/* E-books: sem foto, faixa lateral */
-.ebook h2{font-size:21px}
 
 footer.wrap{margin-top:50px;padding-top:34px;padding-bottom:44px;border-top:1px solid #b9c6b3;text-align:center;font-size:15px;color:var(--muted)}
 footer a{color:var(--ink);font-weight:700;text-decoration:none}
 footer small{display:block;margin-top:10px;font-size:13px}
 
 @media (min-width:760px){
-  header.wrap{padding-top:56px}
-  .marca img{width:140px;height:140px}
-  .marca .nome{font-size:32px}
-  h1{font-size:44px}
-  .grupo{padding-top:48px}
-  .cursos .lista,.ebooks .lista{grid-template-columns:1fr 1fr;gap:26px}
-  .card h2{font-size:28px}
-  .ebook h2{font-size:22px}
+  header.wrap{padding-top:40px}
+  .marca img{width:110px;height:110px}
+  .destaque{padding-top:26px}
+  .destaque .card{flex-direction:row}
+  .destaque .card > a{flex:0 0 56%}
+  .destaque .card img{height:100%;aspect-ratio:auto;min-height:340px}
+  .destaque .txt{padding:40px 40px;justify-content:center}
+  .destaque h2{font-size:36px}
+  .destaque p{flex:0}
+  .destaque .btn{align-self:flex-start;padding:17px 36px}
+  .explore{padding-top:24px}
+      .lista{grid-template-columns:repeat(3,1fr);gap:24px}
 }
 </style>
 </head>
 <body>
 
 <header class="wrap">
-  <a class="marca" href="/"><img src="img/logo-escola.webp" alt="Escola Corpo Botânico" width="120" height="120"></a>
-  <h1>Nossos cursos e produtos</h1>
+  <a class="marca" href="/"><img src="img/logo-escola.webp" alt="Escola Corpo Botânico" width="84" height="84"></a>
+  <h1>Escola Corpo Botânico: cursos e e-books de cosméticos naturais</h1>
 </header>
 
 <main class="wrap">
 
-  <section class="grupo cursos">
-    <h2 class="rotulo">Cursos online</h2>
+  <section class="destaque" aria-label="Destaque">
+    <article class="card">
+      <a class="js-link" href="/carnavalnatural/" tabindex="-1"><img src="img/home-carnaval.jpg" alt="Bella sorrindo e mostrando um frasco de iluminador dourado" width="900" height="675"></a>
+      <span class="selo">Novo curso</span>
+      <div class="txt">
+        <span class="tipo">Curso online</span>
+        <h2>Carnaval Natural</h2>
+        <p>Aprenda a fazer sua própria maquiagem natural para o Carnaval: bioglitter, sombra multifuncional, iluminador corporal e gloss.</p>
+        <a class="btn js-link" href="/carnavalnatural/">Saiba mais</a>
+      </div>
+    </article>
+  </section>
+
+  <section class="explore" aria-label="Outros cursos e e-books">
     <div class="lista">
       <article class="card">
-        <a href="/meusprimeiroscosmeticosnaturais/" tabindex="-1"><img src="img/home-mpcn.jpg" alt="Bella sorrindo atrás da bancada com ingredientes e utensílios" width="900" height="675"></a>
+        <a class="js-link" href="/meusprimeiroscosmeticosnaturais/" tabindex="-1"><img src="img/home-mpcn.jpg" alt="Bella sorrindo atrás da bancada com ingredientes e utensílios" width="900" height="675" loading="lazy"></a>
         <div class="txt">
           <span class="tipo">Curso online</span>
-          <h2>Meus Primeiros Cosméticos Naturais</h2>
+          <h3>Meus Primeiros Cosméticos Naturais</h3>
           <p>Aprenda a fazer seus 5 primeiros cosméticos naturais e sólidos: shampoo, condicionador, desodorante, manteiga e bálsamo.</p>
           <a class="btn js-link" href="/meusprimeiroscosmeticosnaturais/">Saiba mais</a>
         </div>
       </article>
-
       <article class="card">
-        <a href="/carnavalnatural/" tabindex="-1"><img src="img/home-carnaval.jpg" alt="Bella sorrindo e mostrando um frasco de iluminador dourado" width="900" height="675" loading="lazy"></a>
-        <div class="txt">
-          <span class="tipo">Curso online</span>
-          <h2>Carnaval Natural</h2>
-          <p>Crie sua própria maquiagem natural para o Carnaval.</p>
-          <a class="btn js-link" href="/carnavalnatural/">Saiba mais</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="grupo ebooks">
-    <h2 class="rotulo">E-books</h2>
-    <div class="lista">
-      <article class="card ebook">
-        <img src="img/home-vela.jpg" alt="Mãos fazendo massagem com uma vela de massagem acesa em um copo azul" width="900" height="675" loading="lazy">
+        <a class="js-link" href="https://hotmart.com/pt-br/marketplace/produtos/vela-de-massagem-100-natural-um-guia-pratico-completo-para-iniciantes/E108146866K" tabindex="-1"><img src="img/home-vela.jpg" alt="Mãos fazendo massagem com uma vela de massagem acesa em um copo azul" width="900" height="675" loading="lazy"></a>
         <div class="txt">
           <span class="tipo">E-book</span>
-          <h2>Vela de massagem 100% natural</h2>
+          <h3>Vela de massagem 100% natural</h3>
           <p>Um guia prático completo para iniciantes.</p>
           <a class="btn js-link" href="https://hotmart.com/pt-br/marketplace/produtos/vela-de-massagem-100-natural-um-guia-pratico-completo-para-iniciantes/E108146866K">Saiba mais</a>
         </div>
       </article>
-      <article class="card ebook">
-        <img src="img/home-guia.jpg" alt="Bella sorrindo e segurando duas barras de shampoo sólido no rosto" width="900" height="675" loading="lazy">
+      <article class="card">
+        <a class="js-link" href="https://eusoulalquimias.hotmart.host/guiacosmeticosartesanais" tabindex="-1"><img src="img/home-guia.jpg" alt="Bella sorrindo e segurando duas barras de shampoo sólido no rosto" width="900" height="675" loading="lazy"></a>
         <div class="txt">
           <span class="tipo">E-book gratuito</span>
-          <h2>Cosméticos artesanais: o que muda com a nova regulamentação</h2>
+          <h3>Cosméticos artesanais: o que muda com a nova regulamentação</h3>
           <p>Um guia prático para entender as regras da Anvisa e adequar sua produção.</p>
           <a class="btn js-link" href="https://eusoulalquimias.hotmart.host/guiacosmeticosartesanais">Saiba mais</a>
         </div>
